@@ -1,0 +1,2 @@
+[Histological staining](https://www.creative-bioarray.com/products/histological-stains-dyes-list-425.htm) is often used to provide visibility into specific biological tissues. This technique can help us to better conduct molecular biology research. Creative Bioarray provides a series of histological staining methods and related products to help our clients achieve the best dyeing purposes. Our team is always committed to providing customers with high quality products and services.
+
